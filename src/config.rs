@@ -49,7 +49,7 @@ impl Default for ChatGPTConfig {
 
 impl ChatGPTConfig {
     pub fn default_model() -> String {
-        String::from("gpt-3.5-turbo")
+        String::from("gpt-5.6-terra")
     }
 
     pub fn default_url() -> String {
