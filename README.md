@@ -159,11 +159,11 @@ Include your API key in the configuration file:
 ```toml
 [chatgpt]
 openai_api_key = "Your API key here"
-model = "gpt-3.5-turbo"
+model = "gpt-5.6-terra"
 url = "https://api.openai.com/v1/chat/completions"
 ```
 
-The default model is set to `gpt-3.5-turbo`. Check out the [OpenAI documentation](https://platform.openai.com/docs/models/gpt-3-5) for more info.
+The default model is set to `gpt-5.6-terra` (OpenAI's replacement for `gpt-3.5-turbo`, which was shut down on October 23, 2026). Check out the [OpenAI documentation](https://platform.openai.com/docs/models) for more info.
 
 ## llama.cpp
 
